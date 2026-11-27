@@ -4,7 +4,7 @@
 \
 covers basic process management and the role of the linker and loader in Linux
 
-## 
+
 
 ## Files
 
