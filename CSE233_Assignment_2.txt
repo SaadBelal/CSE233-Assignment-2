@@ -25,3 +25,15 @@ The linker job is to combine both files so when you call the method from file 2 
 example 3 dll
 
 Compiled a C file normally and used the command ldd to show the ldd thats has been used by the program
+
+
+
+the Linker JOB 
+
+The linker combines multiple compiled files together as one 
+
+ 
+
+the Loader JOB 
+
+The loader loads the program and its libraries to the memory so it can run 
