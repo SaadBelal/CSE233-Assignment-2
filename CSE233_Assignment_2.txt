@@ -1,0 +1,27 @@
+CSE233 – Operating Systems: Assignment 2
+
+Saad mohamed saad ID: 24100412
+
+Code examples from Lab-5 example 1 fork() in C
+
+pid_t is a datatype way to hold the Process ID (like int / string)
+
+Fork() this function take the running proccess make a copy of it as a child with a pid of 0 to know which one is the ordinal
+so after running the fork we now have 2 proccess one we call the parent with the normal PID and the other is the child with 0 as its PID
+The if condition we already know the child pid is 0 so if the pid = 0 it prints
+CHILD PID: (%d = decimal number)
+
+getpid() return the real process ID thats given by the os
+
+example 2 Role of the linker
+
+File 1 has the Function hello() and defines it
+and in File2 it calls the mothod/function Hello()
+
+Without linking both of the files running file2 would give an error cuz it can't find the function
+
+The linker job is to combine both files so when you call the method from file 2 it can run
+
+example 3 dll
+
+Compiled a C file normally and used the command ldd to show the ldd thats has been used by the program
