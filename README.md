@@ -1,6 +1,5 @@
 # CSE233 Assignment 2
 
-Lab 5 code for the Operating Systems course (fork, linker, loader).
 
 \
 covers basic process management and the role of the linker and loader in Linux
